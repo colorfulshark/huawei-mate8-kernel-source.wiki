@@ -24,7 +24,7 @@
 
 3. 根据编译器版本[下载对应的NDK](https://developer.android.google.cn/ndk/downloads/index.html)，比如4.9.x对应ndk-r14b
 
-4. 修改源码 `include/generated/utsrelease.h` 中的 `UTS_RELEASE` 宏为指定的值，我这里是 `3.10.90-g01f8576`
+4. 修改源码 `include/linux/vermagic.h` 中的 `UTS_RELEASE` 宏为指定的值，我这里是 `3.10.90-g01f8576`，注意需要给字符串加上双引号
 
 5. 修改源码 `build/setenv.sh` 中的环境变量为你本地交叉编译器的值，也可以将交叉编译器设置到环境变量中
 
